@@ -90,8 +90,8 @@ All code is open source:
 [zshagun](https://github.com/cryppit/zshagun) (private gift links from shielded Zcash, NU7 testnet)
 
 When a tool finds a bug in someone else's code, we fix it there too: merged fixes in Zebra, Zingo, viem, ZecHub and the
-NEAR docs, and fixes maintainers made from our reports (Gem Wallet, blockchain_utils, ShapeShift, Unstoppable,
-Blockscout), are listed on [the founder's profile](https://github.com/Anirudh-712).
+NEAR docs, and fixes maintainers made from our reports (Gem Wallet, SSP Wallet, blockchain_utils, ShapeShift,
+Unstoppable, Blockscout), are listed on [the founder's profile](https://github.com/Anirudh-712).
 
 ## How we work
 
