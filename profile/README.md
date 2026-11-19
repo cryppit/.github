@@ -86,11 +86,12 @@ All code is open source:
 [zec-refund-helper](https://github.com/cryppit/zec-refund-helper) ·
 [shield-receipt](https://github.com/cryppit/shield-receipt) ·
 [nu7-readiness](https://github.com/cryppit/nu7-readiness) ·
-[zcash-tex-vectors](https://github.com/cryppit/zcash-tex-vectors) (ZIP 320 test vectors and a reference codec) ·
+[zcash-tex-vectors](https://github.com/cryppit/zcash-tex-vectors) (ZIP 320 test vectors, a reference codec and which wallets can pay TEX) ·
 [zshagun](https://github.com/cryppit/zshagun) (private gift links from shielded Zcash, NU7 testnet)
 
 When a tool finds a bug in someone else's code, we fix it there too: merged fixes in Zebra, Zingo, viem, ZecHub and the
-NEAR docs are listed on [the founder's profile](https://github.com/Anirudh-712).
+NEAR docs, and fixes maintainers made from our reports (Gem Wallet, blockchain_utils, ShapeShift, Unstoppable,
+Blockscout), are listed on [the founder's profile](https://github.com/Anirudh-712).
 
 ## How we work
 
