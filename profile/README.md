@@ -27,13 +27,19 @@ ask for your keys, never sign anything and need no account.
 
 **[Safe to Send](https://cryppit.github.io/safe-to-send/)**: some smart wallets, like an Abstract Global Wallet or a
 Safe, exist on one chain only. Money sent to the same address on another chain can get stuck. Paste the address and the
-chain: you get **Reachable**, **Caution** or **Don't send**, with the reason, read live on 34 chains. It keeps working
-after Abstract shuts down on 15 Dec 2026: all 4,251,573 Abstract wallets are archived. Wallets and exchanges can use the
+chain: you get **Reachable**, **Caution** or **Don't send**, with the reason, read live on 34 chains. Abstract's
+operators announced a shutdown for 15 Dec 2026; the check doesn't depend on it, because 4,304,695 Abstract wallets
+(every one up to 15 Dec) are archived. Wallets and exchanges can use the
 same check through a free API or the [`@cryppit/safe-to-send`](https://www.npmjs.com/package/@cryppit/safe-to-send) library.
 
 **[Address check](https://wheres-my-swap.station-wheres-my-swap.workers.dev/address)**: tells you which chain an address
 belongs to and whether it has a typo, on the 21 chains NEAR Intents pays out to. For Zcash, it says whether a
 transparent-only or a shielded wallet can pay it. Everything runs in your browser.
+
+**[Zcash Send Guard](https://github.com/cryppit/zcash-send-guard)**: since NU8, a valid Zcash address isn't always
+payable. Given the address, the height and the pool your funds are in, it says whether the payment can be made, where
+it lands and why not if it can't. A library for wallets and exchanges ([npm](https://www.npmjs.com/package/zcash-send-guard)),
+with shared test vectors and a draft ZIP in review on the [Zcash forum](https://forum.zcashcommunity.com/t/60330).
 
 ## Your money is stuck on the way
 
@@ -70,8 +76,12 @@ forward to anyone.
 
 ## Watching a network
 
-**[NU7 Readiness](https://cryppit.github.io/nu7-readiness/)**: which Zcash wallets, libraries, bridges and swaps work
-after the NU7 upgrade (6 Nov 2026), from public evidence, re-checked every hour. 42 projects tracked, 29 fixed.
+**[NU8 Readiness](https://cryppit.github.io/nu8-readiness/)**: which Zcash wallets, signers, libraries and services know
+the NU8 upgrade, read from their public source every three hours, with the errors users see when an app is behind.
+48 projects tracked, 27 ready (23 Dec 2026).
+
+**[NU7 Readiness](https://cryppit.github.io/nu7-readiness/)**: the same for the NU7 upgrade (6 Nov 2026), re-checked
+every hour. 42 projects tracked, 26 fixed (23 Dec 2026).
 
 ## For developers
 
@@ -85,13 +95,22 @@ All code is open source:
 [wheres-my-zec](https://github.com/cryppit/wheres-my-zec) ·
 [zec-refund-helper](https://github.com/cryppit/zec-refund-helper) ·
 [shield-receipt](https://github.com/cryppit/shield-receipt) ·
+[nu8-readiness](https://github.com/cryppit/nu8-readiness) ·
 [nu7-readiness](https://github.com/cryppit/nu7-readiness) ·
+[zcash-send-guard](https://github.com/cryppit/zcash-send-guard) ·
+[wallet-verify](https://github.com/cryppit/wallet-verify) (does a wallet page's output depend only on what it says?) ·
 [zcash-tex-vectors](https://github.com/cryppit/zcash-tex-vectors) (ZIP 320 test vectors, a reference codec and which wallets can pay TEX) ·
 [zshagun](https://github.com/cryppit/zshagun) (private gift links from shielded Zcash, NU7 testnet)
 
+Independent checkers, written from the specification rather than anyone's code:
+[zcash-digest-oracle](https://github.com/cryppit/zcash-digest-oracle) (Zcash transactions and blocks, v5 to v7) ·
+[bip360-vectors](https://github.com/cryppit/bip360-vectors) (Bitcoin P2MR) ·
+[ppk-check](https://github.com/cryppit/ppk-check) (the draft Private Policy Keystore ERC) ·
+[chlohen-v2-verify](https://github.com/cryppit/chlohen-v2-verify) (ChloHen-PQ Sign v2)
+
 When a tool finds a bug in someone else's code, we fix it there too: merged fixes in Zebra, Zingo, viem, ZecHub and the
 NEAR docs, and fixes maintainers made from our reports (Gem Wallet, SSP Wallet, blockchain_utils, ShapeShift,
-Unstoppable, Blockscout), are listed on [the founder's profile](https://github.com/Anirudh-712).
+Unstoppable, Blockscout, librustzcash), are listed on [the founder's profile](https://github.com/Anirudh-712).
 
 ## How we work
 
