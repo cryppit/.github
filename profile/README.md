@@ -16,6 +16,7 @@ who can move it and what happens next.** Zcash, Bitcoin, Ethereum and NEAR.
 - **About to send?** Check the address can be reached on that chain: [Safe to Send](https://cryppit.github.io/safe-to-send/)
 - **A NEAR Intents swap never arrived?** See every step and who can move the money: [Where's My Swap](https://wheres-my-swap.station-wheres-my-swap.workers.dev)
 - **Missing ZEC?** Find where it is and what to send to whom: [Where's My ZEC](https://cryppit.github.io/wheres-my-zec/)
+- **ZEC in Sapling, or a Zcash wallet that stopped sending?** See which wallets work after NU8 and which can move Sapling funds out: [Zcash readiness](https://cryppit.github.io/zcash-readiness/)
 - **An L2 withdrawal is stuck?** See the missing step (prove, wait, claim): [Where's My Withdrawal](https://cryppit.github.io/wheres-my-withdrawal/)
 
 ## For developers
@@ -36,7 +37,7 @@ who can move it and what happens next.** Zcash, Bitcoin, Ethereum and NEAR.
 
 **Live readiness boards**
 
-- [NU8 Readiness](https://cryppit.github.io/nu8-readiness/) and [NU7 Readiness](https://cryppit.github.io/nu7-readiness/): which Zcash wallets and services work after each upgrade, from public source
+- [Zcash readiness](https://cryppit.github.io/zcash-readiness/): which Zcash wallets and services keep working through each network change, from public source. One page for the [Sapling exit board](https://cryppit.github.io/zcash-readiness/sapling/), [NU8 Readiness](https://cryppit.github.io/nu8-readiness/) and [NU7 Readiness](https://cryppit.github.io/nu7-readiness/)
 
 <sub>Every other tool (Intent Sentinel, Shield Receipt, Zcash Refund Helper, Recovery Checker, Delegation Check and more) is in
 the [repositories list](https://github.com/orgs/cryppit/repositories).</sub>
